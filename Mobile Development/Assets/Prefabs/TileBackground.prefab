@@ -28,7 +28,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -1.02, y: -1.13, z: 0}
-  m_LocalScale: {x: 0.11127151, y: 0.11127151, z: 0.11127151}
+  m_LocalScale: {x: 0.15074766, y: 0.15074766, z: 0.15074766}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -82,8 +82,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -1955448553306655712, guid: b67f56cbacd18d94ea22b291bcdf526a, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Sprite: {fileID: 7482667652216324306, guid: 9425f6e0a9985f649af9e4f485d10bca, type: 3}
+  m_Color: {r: 1, g: 0.78882444, b: 0.5424528, a: 0.19607843}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -104,7 +104,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b4e87ffac53c438449ca84a1f53557dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GridTile
-  ingredients:
+  spawnedIngredients:
   - {fileID: 708616605081155137, guid: 00e719d1215740b459c0aeb9809bfe2b, type: 3}
   - {fileID: 5590740746127837067, guid: edca0a95e7b018640ac7c5e0fecaf672, type: 3}
   - {fileID: 8837000458940142971, guid: d966fb6ee47cee54381dfe0f5adf4d81, type: 3}
@@ -114,3 +114,8 @@ MonoBehaviour:
   - {fileID: 2553585797838044354, guid: 563a13d11e51d1a49b799b510c905634, type: 3}
   - {fileID: 6628515247064975461, guid: bc305a546d9034b4cb21393e72f29a19, type: 3}
   - {fileID: 3200955615647793649, guid: 41f8616a9077c424c8a0c5d250055655, type: 3}
+  ingredient: {fileID: 0}
+  gridSpaceX: 9
+  gridSpaceY: 9
+  ingredientName: 
+  tileSelected: 0
